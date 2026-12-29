@@ -23,7 +23,7 @@
 
 ## 使えるパソコン
 
-Windows 10・Windows 11（実機で確かめたのは Windows 10 です。Windows 11 では、まだ確かめていません）
+Windows 10・Windows 11
 
 ## ダウンロード
 
